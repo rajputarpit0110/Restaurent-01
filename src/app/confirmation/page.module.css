@@ -1,0 +1,115 @@
+.main {
+  min-height: 100vh;
+  padding-top: 120px;
+  padding-bottom: 4rem;
+  background-color: var(--color-black);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 600px;
+  padding: 0 2rem;
+  text-align: center;
+}
+
+.glassCard {
+  background: var(--color-glass-bg);
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--color-glass-border);
+  border-radius: 8px;
+  padding: 4rem 3rem;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.iconWrapper {
+  margin-bottom: 2rem;
+}
+
+.successIcon {
+  color: #4ade80;
+  filter: drop-shadow(0 0 10px rgba(74, 222, 128, 0.4));
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 5vw, 3rem);
+  color: var(--color-white);
+  margin-bottom: 1rem;
+}
+
+.subtitle {
+  font-family: var(--font-sans);
+  color: var(--color-gray);
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 3rem;
+}
+
+.invoice {
+  width: 100%;
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px dashed rgba(212, 175, 55, 0.3);
+  padding: 2rem;
+  border-radius: 4px;
+  margin-bottom: 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  text-align: left;
+}
+
+.invoice h3 {
+  font-family: var(--font-sans);
+  font-size: 1.1rem;
+  color: var(--color-gold);
+  margin-bottom: 1rem;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+  padding-bottom: 0.5rem;
+}
+
+.summaryItem {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  color: var(--color-gray);
+}
+
+.summaryItem span:last-child {
+  color: var(--color-white);
+  font-weight: 500;
+}
+
+.goldText {
+  color: var(--color-gold) !important;
+  font-weight: bold !important;
+}
+
+.btn {
+  width: 100%;
+  padding: 1.2rem;
+  background: var(--color-gold);
+  color: var(--color-black);
+  border: none;
+  border-radius: 4px;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: bold;
+  cursor: pointer;
+  text-align: center;
+  transition: opacity 0.3s ease;
+  display: block;
+  text-decoration: none;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}

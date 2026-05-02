@@ -1,0 +1,157 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: var(--header-height);
+  z-index: 50;
+  display: flex;
+  align-items: center;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--padding-x);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  letter-spacing: 0.15em;
+  color: var(--color-white);
+  text-transform: uppercase;
+}
+
+.desktopLinks {
+  display: none;
+  gap: 3rem;
+}
+
+.desktopLinks a {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-white);
+  opacity: 0.8;
+  transition: opacity 0.3s ease, color 0.3s ease;
+  position: relative;
+}
+
+.desktopLinks a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 1px;
+  bottom: -4px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: var(--color-gold);
+  box-shadow: 0 0 8px var(--color-gold);
+  transition: width 0.3s ease;
+}
+
+.desktopLinks a:hover {
+  opacity: 1;
+  color: var(--color-gold);
+}
+
+.desktopLinks a:hover::after {
+  width: 100%;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.reserveBtn {
+  display: none;
+  border: 1px solid rgba(212, 175, 55, 0.5);
+  color: var(--color-gold);
+  padding: 0.75rem 1.5rem;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  transition: all 0.4s ease;
+  background: transparent;
+  box-shadow: inset 0 0 0 rgba(212, 175, 55, 0);
+}
+
+.reserveBtn:hover {
+  background: rgba(212, 175, 55, 0.1);
+  border-color: var(--color-gold);
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.2), inset 0 0 10px rgba(212, 175, 55, 0.1);
+}
+
+.mobileToggle {
+  display: flex;
+  color: var(--color-white);
+}
+
+.mobileMenu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: var(--color-black);
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+}
+
+.mobileMenuHeader {
+  height: var(--header-height);
+  padding: 0 var(--padding-x);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mobileLinks {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+.mobileLinks a {
+  font-family: var(--font-serif);
+  font-size: 3rem;
+  color: var(--color-white);
+  transition: color 0.3s ease;
+}
+
+.mobileLinks a:hover {
+  color: var(--color-gold);
+}
+
+.mobileReserveBtn {
+  margin-top: 2rem;
+  border: 1px solid var(--color-gold);
+  color: var(--color-gold);
+  padding: 1rem 2.5rem;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+@media (min-width: 768px) {
+  .desktopLinks {
+    display: flex;
+  }
+  .reserveBtn {
+    display: block;
+  }
+  .mobileToggle {
+    display: none;
+  }
+}

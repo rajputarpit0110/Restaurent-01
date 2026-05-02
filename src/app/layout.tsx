@@ -1,5 +1,11 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import LenisProvider from "@/components/Providers/LenisProvider";
+import CustomCursor from "@/components/UI/CustomCursor";
+import Navbar from "@/components/Navigation/Navbar";
+import LoadingScreen from "@/components/UI/LoadingScreen";
+import ReservationCTA from "@/components/UI/ReservationCTA";
+import AnimatedBackground from "@/components/UI/AnimatedBackground";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -23,8 +29,19 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
-      <body>{children}</body>
+    <html lang="en">
+      <body
+        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+      >
+        <LenisProvider>
+          <AnimatedBackground />
+          <LoadingScreen />
+          <CustomCursor />
+          <Navbar />
+          <ReservationCTA />
+          <main>{children}</main>
+        </LenisProvider>
+      </body>
     </html>
   );
 }
